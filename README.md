@@ -1,6 +1,6 @@
 # DevelopersHub AI/ML Engineering Internship - All Tasks Portfolio
 
-This repository contains my work for the **DevelopersHub Corporation AI/ML Engineering Internship (May - June 2026)**. It includes implementation of 6 machine learning and AI tasks.
+This repository contains my work for the **DevelopersHub Corporation AI/ML Engineering Internship (May - June 2026)**. It includes implementation of machine learning and AI tasks.
 
 ---
 
